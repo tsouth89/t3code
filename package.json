@@ -5,7 +5,7 @@
   "homepage": "https://toolport.studio",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tsouth89/toolport-studio.git"
+    "url": "https://github.com/btsouth/toolport-studio.git"
   },
   "type": "module",
   "scripts": {

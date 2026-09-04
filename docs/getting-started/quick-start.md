@@ -3,7 +3,7 @@
 ## Use a release
 
 Download the latest Windows alpha from
-[GitHub Releases](https://github.com/tsouth89/toolport-studio/releases).
+[GitHub Releases](https://github.com/btsouth/toolport-studio/releases).
 
 Install and authenticate at least one supported provider CLI before starting
 Toolport Studio. The app probes the installed Claude, Codex, Cursor, Grok, and

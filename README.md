@@ -44,7 +44,7 @@ subscription access.
 ## Install
 
 Windows, macOS, and Linux builds are published on the
-[GitHub Releases page](https://github.com/tsouth89/toolport-studio/releases).
+[GitHub Releases page](https://github.com/btsouth/toolport-studio/releases).
 
 | Platform | Download                        | Signing                                                        |
 | -------- | ------------------------------- | -------------------------------------------------------------- |
